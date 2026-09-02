@@ -27,7 +27,7 @@ The Stock Inventory Management System (SIMS) allows businesses to manage their p
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/SriBalajiR28/SIMS.git
    ```
 
 2. **Frontend Setup:**
